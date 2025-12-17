@@ -1,0 +1,2 @@
+databaseChangeLog:
+  - include:db/changelog/03_create_customer_table.yml
